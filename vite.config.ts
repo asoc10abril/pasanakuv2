@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/pasanakuv2/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +15,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png'],
         manifest: {
-          id: '/',
+          id: '/pasanakuv2/',
           name: 'Pasanaku Digital',
           short_name: 'Pasanaku',
           description:
@@ -24,18 +25,18 @@ export default defineConfig(() => {
           display: 'standalone',
           orientation: 'portrait-primary',
           lang: 'es',
-          start_url: '/',
-          scope: '/',
+          start_url: '/pasanakuv2/',
+          scope: '/pasanakuv2/',
           categories: ['finance', 'productivity', 'business'],
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/pasanakuv2/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/pasanakuv2/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
