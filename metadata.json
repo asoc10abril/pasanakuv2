@@ -1,0 +1,6 @@
+{
+  "name": "Pasanaku Digital",
+  "description": "Administrador de pasanaku offline para Android con base de datos local IndexedDB, sorteos, cobros con QR, control de entregas y respaldos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
